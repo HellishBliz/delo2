@@ -1,0 +1,106 @@
+<html>
+<head>
+    <meta http-equiv="content-Type" content="text/html; charset=Windows-1252" />
+    <link rel="stylesheet" type="text/css" href="default.css" media="screen" />
+    <title>Open Series command</title>
+</head>
+
+<body>
+    <div id="container">
+
+        <div id="header">
+            <div class="logo">
+                <img src="./images/logo.png" alt="" />
+            </div> <!-- logo -->
+            <div class="title">Sante DICOM Viewer Free</div>
+        </div> <!-- header -->
+
+        <div id="quote">
+            <br />
+            <table style="height:60px; width:320px;">
+                <tr>
+                    <td>
+                        <b><i style="color:#909090">Open Series command</i></b>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align:right; font-size:0.8em; color:#004d7f;">
+                        File menu
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div id="content">
+            Use this command to open one or more existing series from the hard disk.<br />
+            The Open dialog box provides controls for locating and opening a DICOMDIR file that contains the series.<br />
+            <br />
+            <img src="./images/file_open_dicomdir.png" alt="" /><br />
+            <br />
+            <br />
+            <b>The Open DICOMDIR dialog box</b><br />
+            The Open DICOMDIR dialog box allows the user to preview, select and open one or more series of the DICOMDIR.<br />
+            If you want to select multiple series, hold down the <b>&lt;Ctrl&gt;</b> key, and click the series.
+            <br />
+            <br />
+            <img src="./images/file_open_series.png" alt="" /><br />
+            <br />
+            <br />
+            In the upper part of this dialog box, the DICOMDIR’s contents are displayed in a tree form.<br />
+            The first nodes of this control are the patient items. Under each one of the patient node the user can inspect the content nodes of the studies.<br />
+            On the lower part of this dialog, there is a list of the series for the selected study of the DICOMDIR tree.<br />
+            This list is updated every time the user selects an item on the tree.
+            If there is a selected series, the preview icon displays the first image of this series.<br />
+            <br />
+            <b>Show Image Preview</b><br />
+            If the "Show Image Preview" check box is checked, a preview icon of the first file of the series is displayed. Use the "Image number" controls to preview the image of another file of the series.<br />
+            The user can uncheck the "Show Image Preview" check box if the files are too large, and the program needs a lot of time to create the preview icon.<br />
+            <br />
+            <b>Calculate memory required</b><br />
+            The program can calculate the memory requirement of the selected series and if the memory is not enough the "Memory required" value is blinking.<br />
+            The calculation is approximate because the program cannot evaluate the swap file size. For that reason, the program can open a selected series even though
+            the memory required is slightly larger than the available memory.<br />
+            <br />
+            <b>Open Series</b> button<br />
+            This button is enabled when the user has selected a series in the list control.<br />
+            Press the button "Open Series" to open the selected series. This button does not close the dialog box, thus the user can select and open additional series.<br />
+            <br />
+            <b>Preview Series</b> button<br />
+            This button is enabled when the user has selected a series in the list control.<br />
+            Press this button to preview the files and their header of the selected series.<br />
+            <br />
+            <b>Copy to folder</b><br />
+            This button is enabled when the user has selected a series in the list control.<br />
+            Press this button to copy the files of the selected series in another folder.<br />
+            <br />
+            <b>Done</b><br />
+            This button closes the dialog box.<br />
+            <br />
+            <br />
+            <b>The Preview Series dialog box</b><br />
+            <br />
+            <img src="./images/preview_image.png" alt="" />&nbsp;&nbsp;<img src="./images/preview_header.png" alt="" /><br />
+            <br />
+            The Preview Series dialog box lets the user to preview the files of the series, both images and headers.<br />
+            Ust the "Frame" selection controls to select another file of the series for previewing.<br />
+            <br />
+            <br />
+            <br />
+            <b>Related Topics</b><br />
+            <a href="menu_file.htm">File menu</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_all_in_folder.htm">Open All From Folder</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_folder.htm">Open Folder</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_file.htm">Open File</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_study.htm">Open Study</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_all_in_dicomdir.htm">Open All From DICOMDIR</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_range.htm">Open Range</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_dicom_cdrom.htm">Open DICOM CD/DVD</a><br />
+            Open<img src="./images/menu_arrow.gif" alt="" /><a href="hid_file_open_all_in_dicom_cdrom.htm">Open All From DICOM CD/DVD</a><br />
+        </div>
+        <div id="footer">
+            <p>Copyright © 2018 <a href="http://www.santesoft.com/index.html">Santesoft</a>, all rights reserved</p>
+        </div> <!-- footer -->
+    </div> <!-- container -->
+</body>
+</html>
+

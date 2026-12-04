@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Sante DICOM Viewer - Isi CD</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px system-ui,sans-serif;background:#12151a;color:#e6e6e6;display:flex;height:100vh}
+nav{width:250px;background:#1b2028;padding:12px;overflow:auto;flex:none}
+nav h1{font-size:15px;margin:0 0 12px}nav a{display:block;padding:8px 10px;border-radius:6px;color:#cfd6e0;text-decoration:none;cursor:pointer}
+nav a:hover{background:#262d38}nav a.on{background:#2f6fed;color:#fff}nav small{display:block;color:#7f8a99;margin:14px 10px 4px;text-transform:uppercase;font-size:11px}
+main{flex:1;overflow:auto;padding:20px;min-width:0}h2{margin-top:0}
+.card{background:#1b2028;border-radius:8px;padding:14px;margin-bottom:14px}
+table{border-collapse:collapse;width:100%}td,th{padding:5px 8px;border-bottom:1px solid #2b323d;text-align:left;vertical-align:top;word-break:break-word}th{color:#8fa3bd}
+iframe{width:100%;height:calc(100vh - 90px);border:0;background:#fff;border-radius:8px}
+canvas{max-width:100%;max-height:70vh;background:#000;border-radius:6px;display:block}
+.row{display:flex;gap:16px;flex-wrap:wrap}.row>div{flex:1;min-width:300px}
+label{display:inline-block;margin-right:14px}input[type=range]{vertical-align:middle}
+pre{white-space:pre-wrap;margin:0}button,select{background:#2f6fed;color:#fff;border:0;padding:6px 12px;border-radius:5px;cursor:pointer}
+select{background:#262d38}.tree a{padding:4px 8px}.tree div{margin-left:12px}
+.help{display:flex;gap:12px}.help .tree{width:280px;flex:none;background:#1b2028;border-radius:8px;padding:8px;height:calc(100vh - 90px);overflow:auto}.help iframe{flex:1}
+</style></head><body>
+<nav><h1>Sante DICOM Viewer Free<br><small style="margin:4px 0 0;text-transform:none">Isi CD</small></h1>
+<small>Data pasien</small>
+<a data-p="dicom1">Gambar DICOM 1</a><a data-p="dicom2">Gambar DICOM 2</a>
+<a data-p="info">Info pasien (TXT)</a>
+<small>Dokumen</small>
+<a data-p="pdf">Panduan PDF</a><a data-p="help">Bantuan (CHM)</a>
+<small>Lainnya</small><a data-p="files">Daftar semua file</a></nav>
+<main id="m"></main>
+<script src="vendor/dicomParser.min.js"></script>
+<script src="data.js"></script>
+<script>
+const F="Data/SALMAN ZAIN ZULFIKAR ";const m=document.getElementById("m");
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const get=(u,t)=>fetch(encodeURI(u)).then(r=>{if(!r.ok)throw Error(u);return r[t]()});
+const pages={
+async dicom(n){
+ const buf=Uint8Array.from(atob(DATA.dcm[n]),c=>c.charCodeAt(0)).buffer;const ds=dicomParser.parseDicom(new Uint8Array(buf));
+ const R=ds.uint16("x00280010"),C=ds.uint16("x00280011"),bits=ds.uint16("x00280100"),pr=ds.uint16("x00280103");
+ const inv=(ds.string("x00280004")||"").trim()==="MONOCHROME1";
+ const el=ds.elements.x7fe00010;const px=pr?new Int16Array(buf,el.dataOffset,R*C):new Uint16Array(buf.slice(el.dataOffset,el.dataOffset+R*C*2));
+ let min=1e9,max=-1e9;for(const v of px){if(v<min)min=v;if(v>max)max=v}
+ const meta=DATA.meta["files/SALMAN ZAIN ZULFIKAR "+n+".dcm"];
+ m.innerHTML=`<h2>Gambar DICOM ${n}</h2><div class="row"><div class="card"><canvas id="cv" width="${C}" height="${R}"></canvas><p>
+ <label>Level <input id="wc" type="range" min="${min}" max="${max}" value="${ds.floatString("x00281050")||(min+max)/2}"> <b id="wcv"></b></label>
+ <label>Lebar <input id="ww" type="range" min="1" max="${max-min+1}" value="${ds.floatString("x00281051")||max-min}"> <b id="wwv"></b></label>
+ <label><input id="iv" type="checkbox" ${inv?"checked":""}> Invert</label>
+ <button id="rs">Reset</button> <a style="color:#8fb4ff" href="${encodeURI(F+n+".png")}" target="_blank">Buka PNG asli</a></p>
+ <p style="color:#8fa3bd">${C}×${R}px, ${bits} bit, rentang piksel ${min}–${max}</p></div>
+ <div class="card"><h3 style="margin-top:0">Metadata DICOM (${meta.length} tag)</h3>
+ <input id="q" placeholder="Cari tag / nama / nilai" style="width:100%;padding:6px;margin-bottom:8px;background:#12151a;color:#fff;border:1px solid #333;border-radius:4px">
+ <table><thead><tr><th>Tag<th>Nama<th>Nilai</tr></thead><tbody id="tb"></tbody></table></div></div>`;
+ const cv=document.getElementById("cv"),ctx=cv.getContext("2d"),img=ctx.createImageData(C,R);
+ const g=i=>document.getElementById(i);const d0=[g("wc").value,g("ww").value,g("iv").checked];
+ function draw(){const wc=+g("wc").value,ww=+g("ww").value,iv=g("iv").checked;g("wcv").textContent=wc;g("wwv").textContent=ww;
+  const lo=wc-ww/2;for(let i=0;i<px.length;i++){let v=(px[i]-lo)/ww*255;v=v<0?0:v>255?255:v;if(iv)v=255-v;const j=i*4;img.data[j]=img.data[j+1]=img.data[j+2]=v;img.data[j+3]=255}ctx.putImageData(img,0,0)}
+ ["wc","ww","iv"].forEach(i=>g(i).oninput=draw);g("rs").onclick=()=>{g("wc").value=d0[0];g("ww").value=d0[1];g("iv").checked=d0[2];draw()};draw();
+ const tb=g("tb");const rend=q=>{q=q.toLowerCase();tb.innerHTML=meta.filter(r=>r.join(" ").toLowerCase().includes(q)).map(r=>`<tr><td>${esc(r[0])}<td>${esc(r[1])}<td>${esc(r[3])}</tr>`).join("")};
+ g("q").oninput=e=>rend(e.target.value);rend("");
+},
+async dicom1(){return this.dicom(1)},async dicom2(){return this.dicom(2)},
+async info(){let h="<h2>Info pasien</h2>";for(const n of [1,2]){const t=DATA.txt[n];
+ h+=`<div class="card"><h3 style="margin-top:0">File ${n}</h3><table>`+t.trim().split(/\r?\n/).map(l=>{const i=l.indexOf(":");return `<tr><th>${esc(l.slice(0,i))}<td>${esc(l.slice(i+1))}</tr>`}).join("")+"</table></div>"}m.innerHTML=h},
+async pdf(){m.innerHTML=`<h2>Panduan Quick Start (PDF)</h2><iframe src="sante_dicom_viewer_free_qsg.pdf"></iframe>`},
+async help(){const toc=DATA.toc;
+ const tr=a=>a.map(x=>`<div>${x.u?`<a data-u="${esc(x.u)}">${esc(x.t)}</a>`:`<b style="padding:4px 8px;display:block">${esc(x.t)}</b>`}${tr(x.c)}</div>`).join("");
+ m.innerHTML=`<h2>Bantuan Sante DICOM Viewer</h2><div class="help"><div class="tree">${tr(toc)}</div><iframe name="hf" src="help/${toc[0].c[0]?.u||toc[0].u}"></iframe></div>`;
+ m.querySelectorAll(".tree a").forEach(a=>a.onclick=()=>{document.querySelector("iframe[name=hf]").src="help/"+a.dataset.u})},
+async files(){const L=[["Autorun.inf / Autorun - a.inf / Autorun - f.inf","File autorun Windows (membuka SDViewerFREE32/64.exe saat CD dimasukkan)"],["SDViewerFREE32.exe / SDViewerFREE64.exe","Aplikasi viewer untuk Windows. Tidak bisa dijalankan di Mac/browser."],["SDViewerFREE.chm","Bantuan, dibaca di menu Bantuan (CHM)"],["sante_dicom_viewer_free_qsg.pdf","Panduan, dibaca di menu Panduan PDF"],["Data/SALMAN ZAIN ZULFIKAR 1|2 .dcm / .png / .txt","Citra DICOM, pratinjau PNG, dan info pasien"]];
+ m.innerHTML=`<h2>Daftar semua file di CD</h2><div class="card"><table>${L.map(r=>`<tr><th>${esc(r[0])}<td>${esc(r[1])}</tr>`).join("")}</table></div>`}
+};
+async function go(p){document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.p===p));
+ try{await pages[p].call(pages)}catch(e){m.innerHTML=`<div class="card">Gagal memuat: ${esc(e.message)}<br></div>`}location.hash=p}
+document.querySelectorAll("nav a").forEach(a=>a.onclick=()=>go(a.dataset.p));
+go(location.hash.slice(1)in pages?location.hash.slice(1):"dicom1");
+</script></body></html>

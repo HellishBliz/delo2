@@ -1,0 +1,62 @@
+<html>
+<head>
+    <meta http-equiv="content-Type" content="text/html; charset=Windows-1252" />
+    <link rel="stylesheet" type="text/css" href="default.css" media="screen" />
+    <title>File Contents command</title>
+</head>
+
+<body>
+    <div id="container">
+
+        <div id="header">
+            <div class="logo">
+                <img src="./images/logo.png" alt="" />
+            </div> <!-- logo -->
+            <div class="title">Sante DICOM Viewer Free</div>
+        </div> <!-- header -->
+
+        <div id="quote">
+            <br />
+            <table style="height:60px; width:320px;">
+                <tr>
+                    <td>
+                        <b><i style="color:#909090">File Contents command</i></b>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="text-align:right; font-size:0.8em; color:#004d7f;">
+                        View menu
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div id="content">
+            Use this command to view the header of the active DICOM document.<br />
+            <br />
+            <img src="./images/file_header.png" /><br />
+            <br />
+            On the top of the dialog there is the content tab control that allows you to select the kind of information you want to see
+            (all, patient information, series information, physician information or image details).<br />
+            <br />
+            <b>Hide zero length fields</b> checkbox<br />
+            Use this check box to show or hide tags which have no information, in order to minimize the length of the list.<br />
+            <br />
+            <b>Hide private fields</b> checkbox<br />
+            Use this check box to show or hide tags which belong to the machine vendor, in order to minimize the length of the list.
+            These tags are not described in the DICOM standard and there is no "Tag Name" (or Description) for these, unless the user has loaded an external dictionary. <br />
+            <br />
+            <b>Export to text file</b> button<br />
+            Press this button to save the header information to a text file. The program always saves the whole header regardless of the content tab current selection.
+            The text file can be opened with notepad. <br />
+            <br />
+            <b>Help</b> button<br />
+            Displays this help content. <br />
+        </div>
+        <div id="footer">
+            <p>Copyright © 2018 <a href="http://www.santesoft.com/index.html">Santesoft</a>, all rights reserved</p>
+        </div> <!-- footer -->
+    </div> <!-- container -->
+</body>
+</html>
+

@@ -1,0 +1,6 @@
+*.exe
+*.inf
+.DS_Store
+._*
+.agents/
+.kiro/

@@ -1,0 +1,10 @@
+Accession No.:2026110427
+Patient ID:354929
+Patient's Name:SALMAN ZAIN ZULFIKAR
+Sex:M
+Date of Birth:09.03.2005
+Exposure Date:25.11.2026
+Study ID:
+Requesting Department:
+Body Part Examined:UP_EXM
+Menu Name:HAND

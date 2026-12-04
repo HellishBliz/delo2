@@ -1,0 +1,864 @@
+<html>
+<head>
+<meta name="GENERATOR" content="Microsoft&reg; HTML Help Workshop 4.1">
+<!-- Sitemap 1.0 -->
+</HEAD><BODY>
+<OBJECT type="text/site properties">
+	<param name="Window Styles" value="0x800025">
+</OBJECT>
+<UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Introduction">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Help Topics">
+			<param name="Local" value="main_index.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="The Help System">
+			<param name="Local" value="the_help_system.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="About Santesoft">
+			<param name="Local" value="about_santesoft.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="License Agreement">
+			<param name="Local" value="license_agreement.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Legal Notices">
+			<param name="Local" value="legal_notices.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Bibliography">
+			<param name="Local" value="bibliography.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="The DICOM Protocol">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="The DICOM Protocol">
+			<param name="Local" value="the_dicom_protocol.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="The DICOM file format">
+			<param name="Local" value="the_dicom_file_format.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="The DICOMDIR file format">
+			<param name="Local" value="the_dicomdir_file_format.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Program's Basics">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="About Sante DICOM Viewer Free">
+			<param name="Local" value="about_the_software.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="System Requirements">
+			<param name="Local" value="system_requirements.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="The user interface">
+			<param name="Local" value="the_user_interface.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Customize the interface (Toolbars and menus)">
+			<param name="Local" value="customizable_interface.htm">
+			</OBJECT>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Take calibrated Ultrasound measurements">
+			<param name="Local" value="ultrasound_measurements.htm">
+			</OBJECT>
+	</UL>
+	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Menus">
+		</OBJECT>
+	<UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="File Menu">
+			<param name="Local" value="menu_file.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Open">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open All From Folder">
+					<param name="Local" value="hid_file_open_all_in_folder.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open Folder">
+					<param name="Local" value="hid_file_open_folder.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open File">
+					<param name="Local" value="hid_file_open_file.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open Series">
+					<param name="Local" value="hid_file_open_series.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open Study">
+					<param name="Local" value="hid_file_open_study.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open All From DICOMDIR">
+					<param name="Local" value="hid_file_open_all_in_dicomdir.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open Range">
+					<param name="Local" value="hid_file_open_range.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open DICOM CD/DVD">
+					<param name="Local" value="hid_file_open_dicom_cdrom.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Open All From DICOM CD/DVD">
+					<param name="Local" value="hid_file_open_all_in_dicom_cdrom.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Close">
+				<param name="Local" value="hid_file_close_series.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Close All">
+				<param name="Local" value="hid_file_close_all_series.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Revert">
+				<param name="Local" value="hid_file_revert.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Copy To Folder">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Copy File To Folder">
+					<param name="Local" value="hid_file_copy_file_to_folder.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Copy Series To Folder">
+					<param name="Local" value="hid_file_copy_series_to_folder.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="New DICOMDIR">
+				<param name="Local" value="hid_file_new_dicomdir.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Export Selected">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="DICOM To HTML File">
+					<param name="Local" value="hid_export_dicom_to_html.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Series To HTML File">
+					<param name="Local" value="hid_export_series_to_html_file.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="DICOM Header(s) To Text File(s)">
+					<param name="Local" value="hid_export_header_to_text.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To JPEG File(s)">
+					<param name="Local" value="hid_export_frames_to_jpeg.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To TIFF File(s)">
+					<param name="Local" value="hid_export_frames_to_tiff.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To PNG File(s)">
+					<param name="Local" value="hid_export_frames_to_png.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To Bitmap File(s)">
+					<param name="Local" value="hid_export_frames_to_bitmap.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Export All">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="DICOM To HTML File">
+					<param name="Local" value="hid_export_all_dicom_to_html.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Series To HTML File">
+					<param name="Local" value="hid_export_all_series_to_html_file.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="DICOM Header(s) To Text File(s)">
+					<param name="Local" value="hid_export_all_header_to_text.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To JPEG File(s)">
+					<param name="Local" value="hid_export_all_frames_to_jpeg.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To TIFF File(s)">
+					<param name="Local" value="hid_export_all_frames_to_tiff.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To PNG File(s)">
+					<param name="Local" value="hid_export_all_frames_to_png.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Frame(s) To Bitmap File(s)">
+					<param name="Local" value="hid_export_all_frames_to_bitmap.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Create DICOM CD/DVD">
+				<param name="Local" value="hid_file_create_dicom_cdrom.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Print">
+				<param name="Local" value="hid_file_print.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Print Preview">
+				<param name="Local" value="hid_file_print_preview.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Print Setup">
+				<param name="Local" value="hid_file_print_setup.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Exit">
+				<param name="Local" value="hid_app_exit.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Edit Menu">
+			<param name="Local" value="menu_edit.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Undo">
+				<param name="Local" value="hid_edit_undo.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Redo">
+				<param name="Local" value="hid_edit_redo.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Apply To All Frames">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Processing Actions">
+					<param name="Local" value="hid_apply_to_all_frames_processing_actions.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Annotation Actions">
+					<param name="Local" value="hid_apply_to_all_frames_annotation_actions.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Zoom Actions">
+					<param name="Local" value="hid_apply_to_all_frames_zoom_actions.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Copy Image">
+				<param name="Local" value="hid_edit_copy_image.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Copy Annotated Image">
+				<param name="Local" value="hid_edit_copy_annotated_image.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Copy Patient Data">
+				<param name="Local" value="hid_edit_copy_patient_data.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Delete All Annotations">
+				<param name="Local" value="hid_edit_delete_all_annotations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Empty Clipboard">
+				<param name="Local" value="hid_edit_empty_clipboard.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="View Menu">
+			<param name="Local" value="menu_view.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Toolbars and Docking Windows">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Main Toolbar">
+					<param name="Local" value="hid_view_toolbar_standard.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="View Toolbar">
+					<param name="Local" value="hid_view_toolbar_view.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Tools Toolbar">
+					<param name="Local" value="hid_view_toolbar_tools.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Panes and Status Bar">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Series Pane">
+					<param name="Local" value="hid_view_series_pane.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="DICOMDIR Pane">
+					<param name="Local" value="hid_view_dicomdir_pane.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Status Bar">
+					<param name="Local" value="hid_view_status_bar.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Level-Window Dialog Box">
+				<param name="Local" value="hid_view_level_window_dialog_box.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Synchronized Series Frames">
+				<param name="Local" value="hid_view_synchronized_series_frames.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Synchronized Series Level-Window">
+				<param name="Local" value="hid_view_synchronized_series_level_window.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Synchronize Field of View">
+				<param name="Local" value="hid_view_synchronize_field_of_view.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="All Localizer Lines">
+				<param name="Local" value="hid_view_all_localizers.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Cross Reference Lines">
+				<param name="Local" value="hid_view_cross_reference_lines.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="US Region">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="First Region">
+					<param name="Local" value="hid_view_first_us_region.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Previous Region">
+					<param name="Local" value="hid_view_previous_us_region.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Next Region">
+					<param name="Local" value="hid_view_next_us_region.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Last Region">
+					<param name="Local" value="hid_view_last_us_region.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Set Active US Region">
+					<param name="Local" value="hid_view_us_region_details.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Volume">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="First Volume">
+					<param name="Local" value="hid_view_first_volume.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Previous Volume">
+					<param name="Local" value="hid_view_previous_volume.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Next Volume">
+					<param name="Local" value="hid_view_next_volume.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Last Volume">
+					<param name="Local" value="hid_view_last_volume.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Annotations">
+				<param name="Local" value="hid_view_annotations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Texts And Arrows">
+				<param name="Local" value="hid_view_texts_and_arrows.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Measurements">
+				<param name="Local" value="hid_view_measurements.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Overlays">
+				<param name="Local" value="hid_view_overlays.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="File Contents">
+				<param name="Local" value="hid_view_file_header.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Hexadecimal Viewer">
+				<param name="Local" value="hid_view_file_with_hex_viewer.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="File Information">
+				<param name="Local" value="hid_view_file_information.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Image Menu">
+			<param name="Local" value="menu_image.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="View">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="First Image">
+					<param name="Local" value="hid_view_first_image.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Previous Image">
+					<param name="Local" value="hid_view_previous_image.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Next Image">
+					<param name="Local" value="hid_view_next_image.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Last Image">
+					<param name="Local" value="hid_view_last_image.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Zoom">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Actual Size">
+					<param name="Local" value="hid_view_actual_size.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Zoom In">
+					<param name="Local" value="hid_view_zoom_zoom_in.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Zoom Out">
+					<param name="Local" value="hid_view_zoom_zoom_out.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Fit On Screen">
+					<param name="Local" value="hid_view_zoom_fit_on_screen.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Fit Width">
+					<param name="Local" value="hid_view_zoom_fit_width.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Fit Height">
+					<param name="Local" value="hid_view_zoom_fit_height.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Rotate 90&deg; Left">
+				<param name="Local" value="hid_image_rotate_90_left.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Rotate 90&deg; Right">
+				<param name="Local" value="hid_image_rotate_90_right.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Rotate 180&deg;">
+				<param name="Local" value="hid_image_rotate_180.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Flip Horizontal">
+				<param name="Local" value="hid_image_flip_horizontal.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Flip Vertical">
+				<param name="Local" value="hid_image_flip_vertical.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Invert Intensity">
+				<param name="Local" value="hid_image_invert_intensity.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Invert Frame Order">
+				<param name="Local" value="hid_image_invert_frame_order.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Apply Palette">
+				<param name="Local" value="hid_image_palettes.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="View Palette">
+				<param name="Local" value="hid_image_view_palette.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Save As Image (JPG, BMP, TIF, PNG)">
+				<param name="Local" value="hid_edit_save_as_image.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Filter Menu">
+			<param name="Local" value="menu_filter.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Blur">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Blur">
+					<param name="Local" value="hid_filter_blur.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Blur More">
+					<param name="Local" value="hid_filter_blur_more.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Gaussian Blur">
+					<param name="Local" value="hid_filter_gaussian_blur.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Smoothing">
+					<param name="Local" value="hid_filter_smoothing.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Local Averaging">
+					<param name="Local" value="hid_filter_local_averaging.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Sharpness">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Sharpen">
+					<param name="Local" value="hid_filter_sharpen.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Sharpen More">
+					<param name="Local" value="hid_filter_sharpen_more.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Unsharp Mask">
+					<param name="Local" value="hid_filter_unsharp_mask.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Enhance Focus">
+					<param name="Local" value="hid_filter_enhance_focus.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Edge Detection">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Laplacian">
+					<param name="Local" value="hid_filter_laplacian.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Laplacian of Gaussian">
+					<param name="Local" value="hid_filter_laplacian_of_gaussian.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Prewitt">
+					<param name="Local" value="hid_filter_prewitt.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Sobel">
+					<param name="Local" value="hid_filter_sobel.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Kirsch">
+					<param name="Local" value="hid_filter_kirsch.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Edge Enchancement">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Using Laplacian">
+					<param name="Local" value="hid_filter_edge_enchancement_laplacian.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Using Prewitt">
+					<param name="Local" value="hid_filter_edge_enchancement_prewitt.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Using Sobel">
+					<param name="Local" value="hid_filter_edge_enchancement_sobel.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Using Kirsch">
+					<param name="Local" value="hid_filter_edge_enchancement_kirsch.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Edge Enhancement">
+					<param name="Local" value="hid_filter_adjust_edge_enhancement.htm">
+					</OBJECT>
+			</UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Min Mask">
+				<param name="Local" value="hid_filter_min_mask.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Median Mask">
+				<param name="Local" value="hid_filter_median_mask.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Max Mask">
+				<param name="Local" value="hid_filter_max_mask.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Dust and Scratches">
+				<param name="Local" value="hid_filter_dust_and_scratches.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Simple Mask">
+				<param name="Local" value="hid_filter_simple_mask.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Movie Menu">
+			<param name="Local" value="menu_movie.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Play">
+				<param name="Local" value="hid_movie_play.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Play Reverse">
+				<param name="Local" value="hid_movie_play_reverse.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Play Loop">
+				<param name="Local" value="hid_movie_play_loop.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Play Sweep">
+				<param name="Local" value="hid_movie_play_sweep.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Play Fast Forward">
+				<param name="Local" value="hid_movie_play_fast_forward.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Rewind">
+				<param name="Local" value="hid_movie_rewind.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Options">
+				<param name="Local" value="hid_movie_options.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Tools Menu">
+			<param name="Local" value="menu_tools.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Pan Hand">
+				<param name="Local" value="hid_tools_pan_hand.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Level-Window">
+				<param name="Local" value="hid_tools_level_window.htm">
+				</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Frame Browser">
+				<param name="Local" value="hid_tools_frame_browser.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Zoom In/Out">
+				<param name="Local" value="hid_tools_zoom_in_out.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Zoom Window">
+				<param name="Local" value="hid_tools_zoom_window.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Dynamic Zoom">
+				<param name="Local" value="hid_tools_zoom_dynamic.htm">
+				</OBJECT>
+
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="ROI Tool">
+				<param name="Local" value="hid_tools_roi.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Rectangular ROI Tool">
+				<param name="Local" value="hid_tools_rectangular_roi.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Intensity/Color Picker">
+				<param name="Local" value="hid_tools_color_picker.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Measure Distance">
+				<param name="Local" value="hid_tools_measure_distance.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Measure Angle">
+				<param name="Local" value="hid_tools_measure_angle.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Polyline">
+				<param name="Local" value="hid_tools_polyline.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Annotation Text">
+				<param name="Local" value="hid_tools_annotation_text.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Annotation Arrow">
+				<param name="Local" value="hid_tools_annotation_arrow.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Erase Annotation">
+				<param name="Local" value="hid_tools_erase_annotation.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Move Annotation">
+				<param name="Local" value="hid_tools_move_annotation.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Utilities Menu">
+			<param name="Local" value="menu_utilities.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Compare Files">
+				<param name="Local" value="hid_utilities_compare_files.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="DICOM Hex Viewer">
+				<param name="Local" value="hid_utilities_dicom_hex_viewer.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Calculator">
+				<param name="Local" value="hid_utilities_calculator.htm">
+				</OBJECT>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Options Menu">
+			<param name="Local" value="menu_options.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Tiles Layout">
+				<param name="Local" value="hid_options_tiles_layout.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Level-Window Presets">
+				<param name="Local" value="hid_level_window_presets.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Mouse Options">
+				<param name="Local" value="hid_options_mouse_options.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Other Options">
+				<param name="Local" value="hid_options_other_options.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Default Annotations">
+				<param name="Local" value="hid_options_default_annotations.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Annotation Font Setup">
+				<param name="Local" value="hid_options_annotation_font_setup.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Pixel Spacing & Slice Thickness Setup">
+				<param name="Local" value="hid_options_pixel_spacing_slice_thickness_setup.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Measurement Units">
+				</OBJECT>
+			<UL>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Pixels">
+					<param name="Local" value="hid_measurement_units_pixels.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Millimeters">
+					<param name="Local" value="hid_measurement_units_millimeters.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="Centimeters">
+					<param name="Local" value="hid_measurement_units_centimeters.htm">
+					</OBJECT>
+				<LI> <OBJECT type="text/sitemap">
+					<param name="Name" value="US Region's Units">
+					<param name="Local" value="hid_measurement_units_usregion.htm">
+					</OBJECT>
+			</UL>
+		</UL>
+		<LI> <OBJECT type="text/sitemap">
+			<param name="Name" value="Help Menu">
+			<param name="Local" value="menu_help.htm">
+			</OBJECT>
+		<UL>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Help Index">
+				<param name="Local" value="hid_help_index.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Quick Start Guide">
+				<param name="Local" value="hid_help_quick_start_guide.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="About Sante DICOM Viewer Free">
+				<param name="Local" value="hid_app_about.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Check For Updates">
+				<param name="Local" value="hid_help_check_for_updates.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Contact Author">
+				<param name="Local" value="hid_help_contact_author.htm">
+				</OBJECT>
+			<LI> <OBJECT type="text/sitemap">
+				<param name="Name" value="Author's Web Site">
+				<param name="Local" value="hid_help_authors_web_site.htm">
+				</OBJECT>
+		</UL>
+	</UL>
+</UL>
+</BODY></HTML>
